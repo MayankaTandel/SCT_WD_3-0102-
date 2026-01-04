@@ -1,0 +1,68 @@
+*{
+    margin:0;
+    padding:0;
+}
+body{
+    background-color:purple; /*cooler palatte(google) se generated colors  */
+    text-align: center;
+}
+.container{      
+height: 70vh;
+/* .container matlab container class (similar to myclass) jitna page hai uska 70 % game ko jayega */
+display: flex;
+ justify-content: center;
+ align-items: center;
+}
+.game{
+    height: 60vmin;
+    width: 60vmin;
+    display: flex;
+    /* to display all boxes in same line*/
+    flex-wrap: wrap;
+     /* to display remaing boxes in next line*/
+     justify-content: center;
+     align-items: center;
+     gap: 1.5vmin;
+     /* boxes ke bech mei gap */
+}
+.box{
+    /* 1 line mei 3 boxes every line approx 20 % so 18  */
+    height: 18vmin;
+    width:18vmin;
+    border-radius: 1rem;
+    /* to make borders curve */
+    border: none;
+    box-shadow: 0 0 1rem rgba(0,0,0,0.3);
+    font-size: 8vmin;
+    /* size of x and 0 inside boxes sqaures */
+    color: #b0413e;
+    background-color: #ffffc7;
+     /* disable hone ke bad background color */
+}
+#reset-btn{
+    padding: 1rem;
+    font-size: 1.25rem;
+    background-color: black;
+    color: white;
+    border-radius: 1rem;
+    border: none;
+}
+#new-btn{
+    padding: 1rem;
+    font-size: 1.25rem;
+    background-color: black;
+    color: white;
+    border-radius: 1rem;
+    border: none;
+}
+#msg{
+    color: #ffffc7;
+    font-size: 5vmin;
+}
+.msg-container{
+    height: 30vmin;
+}
+.hide {
+    display: none;
+}
+
